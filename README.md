@@ -1,8 +1,8 @@
-[![GoDoc](https://godoc.org/github.com/michaelmaltese/golang-distributed-filesystem?status.png)](https://godoc.org/github.com/michaelmaltese/golang-distributed-filesystem) [![Build Status](https://travis-ci.org/michaelmaltese/golang-distributed-filesystem.svg?branch=master)](https://travis-ci.org/michaelmaltese/golang-distributed-filesystem)
+[![GoDoc](https://godoc.org/github.com/michaelmaltese/opCPT?status.png)](https://godoc.org/github.com/michaelmaltese/opCPT) [![Build Status](https://travis-ci.org/michaelmaltese/opCPT.svg?branch=master)](https://travis-ci.org/michaelmaltese/opCPT)
 
 Writing a HDFS clone in [Go](http://golang.org) to learn more about Go and the nitty-gritty of distributed systems.  [@michaelmaltese](https://twitter.com/michaelmaltese)
 
-## Features/TODO
+# opCPT
 
 - [x] MetaDataNode/DataNode handle uploads
 - [x] MetaDataNode/DataNode handle downloads
